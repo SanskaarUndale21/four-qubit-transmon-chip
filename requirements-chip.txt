@@ -1,0 +1,5 @@
+# Layout environment (Qiskit Metal pins old versions; keep it separate).
+# pyaedt 0.6.46 must be built without build isolation first:
+#   pip install --no-build-isolation pyaedt==0.6.46
+qiskit-metal==0.1.5
+pyaedt==0.6.46
